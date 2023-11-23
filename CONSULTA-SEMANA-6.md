@@ -1,4 +1,4 @@
-# Nombre: *Steveen Alexander Cuenca Guamán*
+# Nombre: *Steveen Alexander Cuenca Guaman*
 ***
 1. Crear una función con nombre (integración) que use el método de Simpson para
 calcular el valor aproximado de cualquier función _f(x)_.
