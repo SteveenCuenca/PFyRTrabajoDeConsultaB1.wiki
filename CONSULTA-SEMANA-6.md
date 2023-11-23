@@ -45,6 +45,9 @@ def calcularError(vE: Double, Vo: Double): Double = {
   Math.abs(vE - Vo)
 }
 ```
+2. Calcula el error que se presenta en cada aproximación. El error es igual al valor
+absoluto de la resta entre el valor esperado y el valor obtenido, así:
+![image](https://github.com/SteveenCuenca/PFyRTrabajoDeConsultaB1/assets/115649560/38c546d2-080b-424d-8a22-88b610753566)
 * Aquí se ejecuta la funcion _calcularError_
 ```scala
 calcularError(7.33, integracion(p1, 3, 5))
