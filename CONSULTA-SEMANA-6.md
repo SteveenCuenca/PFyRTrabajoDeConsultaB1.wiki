@@ -2,6 +2,10 @@
 ***
 1. Crear una función con nombre (integración) que use el método de Simpson para
 calcular el valor aproximado de cualquier función _f(x)_.
+![image](https://github.com/SteveenCuenca/PFyRTrabajoDeConsultaB1/assets/115649560/088ec147-dbaa-4cca-aeca-0d494d1bdf9d) 
+
+![image](https://github.com/SteveenCuenca/PFyRTrabajoDeConsultaB1/assets/115649560/a576e82d-2bb7-4f00-b729-d862bc85f93e)
+
 * Funcion de integración.
 ```scala
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
